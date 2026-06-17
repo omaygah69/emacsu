@@ -1,0 +1,21 @@
+;; Packages
+(require 'package)
+(add-to-list 'package-archives '("melpa" . "https://melpa.org/packages/"))
+;; (nyan-mode -1)
+;; (doom-modeline-mode -1)
+;; (simple-modeline-mode 1)
+(global-corfu-mode)
+(feebleline-mode 1)
+(drag-stuff-global-mode 1)
+(drag-stuff-define-keys)
+(vertico-mode 1)
+(vertico-posframe-mode 1)
+(add-hook 'vterm-mode-hook (lambda ()
+                             (display-line-numbers-mode -1)))
+(add-hook 'treemacs-mode-hook (lambda ()
+                             (display-line-numbers-mode -1)))
+(setq treemacs-follow-mode t)
+(setq treemacs-project-follow-mode t)
+;; (require 'multiple-cursors)
+
+
